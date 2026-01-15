@@ -1,0 +1,16 @@
+{
+    "json": {
+      "enabled": true,
+      "output": "jsonlogs/log.json",
+      "formater": "cucumber-json-formatter.exe"
+    },
+    "html": {
+        "enabled": true,
+        "output": "cypress/cucumber-html/cucumber-html.html"
+        
+    },    
+    "messages": {
+      "enabled": true,
+      "output": "jsonlogs/messages.ndjson"
+    }
+}
